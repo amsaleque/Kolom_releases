@@ -1,0 +1,11 @@
+কলম (Kolom), Copyright (c) 2026 Dr. Ahmed Mortuza Saleque
+
+Kolom contains work by others:
+
+- tinyasr, https://github.com/dkaraush/tinyasr, Apache License 2.0 (tinyasr-Apache-2.0.txt).
+  Changed for Kolom: how the first word after a silence is kept, and how Bangla sentences end.
+  Its speech models were trained mainly on YODAS v3 (Creative Commons Attribution 3.0).
+- Anek Bangla, https://github.com/EkType/Anek, SIL Open Font License 1.1 (anek-bangla-OFL.txt).
+- Silero VAD, https://github.com/snakers4/silero-vad, MIT License (silero-vad-MIT.txt).
+- Bangla word counts made from Mozilla Common Voice sentences, public domain (CC0).
+- Tauri and other Rust libraries, mostly under the MIT License or the Apache License 2.0.
